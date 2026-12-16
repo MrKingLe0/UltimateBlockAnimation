@@ -11,7 +11,6 @@ bin/
 *.iws
 *.ipr
 .vscode/
-nbproject/
 
 # OS
 .DS_Store
