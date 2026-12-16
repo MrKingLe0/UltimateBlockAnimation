@@ -1,5 +1,5 @@
 <div align="center">
-
+<img width="1280" height="640" alt="uba_banner" src="https://github.com/user-attachments/assets/125250a7-0a0b-4529-b85f-1948a055c379" />
 
 **Create animated builds, moving gates, cutscenes, and 3D particle effects right inside Minecraft—no config editing needed.**
 
