@@ -1,36 +1,67 @@
-# UltimateBlockAnimation
+<div align="center">
 
-A Paper `1.21.11+` block animation plugin with structure-block style multi-frame capture, diff-based playback, full GUI menus, and operator hotbar editor tools.
+<img width="100%" alt="UltimateBlockAnimation Banner" src="https://github.com/user-attachments/assets/15602311-325b-4713-8927-52f09168d36b" />
 
-## Features
-- **Main Animations GUI (`/uba menu`)**: Paginated overview of all animations with quick play/stop, create, wand, and reload buttons.
-- **Animation Edit GUI (`/uba gui <name>`)**: Opens automatically when an animation is created. Edit frames, block update mode (`REAL` default or `CLIENT_SIDE` packets), entity support (`false` by default), auto-play on boot, playback mode (`ONCE`, `LOOP`, `PING_PONG`), timing delays, and region bounds.
-- **Single-Frame Editing (GUI & Command)**: Load, overwrite/save, insert, duplicate, reorder, set custom per-frame delay, or delete any individual frame.
-- **Operator Hotbar Editor (`/uba edit <name>`)**: Safely saves and restores your hotbar, provides dedicated frame navigation/capture/GUI tools, and renders a live particle bounding box around the region.
-- **Performance First**: Palette-compressed GZIP `.uba` frame files, async disk I/O, chunk-loaded checks, and diff-only block updates.
+<br />
 
-## Building the Plugin
-Requires **Java 21+** (works with JDK 21 or JDK 25 compiling to Java 21 bytecode) and **Gradle**:
+**Create animated builds, moving gates, cutscenes, and 3D particle effects right inside Minecraft—no config editing needed.**
+
+<br />
+
+<a href="https://modrinth.com/plugin/ultimateblockanimation"><img alt="Download on Modrinth" height="40" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/available/modrinth_vector.svg" /></a>
+<a href="https://discord.gg/your-invite"><img alt="Join Discord" height="40" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/social/discord-plural_vector.svg" /></a>
+<a href="https://github.com/MrKingLe0/UltimateBlockAnimation/wiki"><img alt="Read Documentation" height="40" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/documentation/generic_vector.svg" /></a>
+
+<br />
+
+<kbd>Paper 1.21.11+ / 26.2</kbd> &nbsp; <kbd>Java 21+</kbd> &nbsp; <kbd>No Dependencies</kbd>
+
+</div>
+
+---
+
+## ▸ Features
+
+* **In-Game Editor** — Select an area with `/uba wand`, build frame by frame like a flipbook, and control everything from clean menus (`/uba`).
+* **Flexible Playback** — Play once, loop, bounce (ping-pong), or reverse. Choose between real world blocks or lag-free client-side packet blocks.
+* **42 Particle Effects** — Add customizable 3D shapes and motion patterns (magic circles, spirals, waves, pillars, trees, and more) to any frame—or place particle presets permanently in your world.
+* **Entity & Armor Stand Support** — Animate mobs and armor stands alongside your blocks, and edit their gear, pose, scale, and hitbox right in-game.
+* **Sounds, Commands & Triggers** — Attach sounds and commands to frames, and auto-play animations when players walk close, sneak, look at them, or hold an item.
+* **Presets & `.ubapack` Sharing** — Save reusable presets or export animations to move between servers. Place them with a live ghost preview, chat nudge buttons, and automatic terrain restore if deleted.
+
+---
+
+## ▸ Quick Start
+
+1. Download `UltimateBlockAnimation-1.0.0.jar` from [Releases](https://github.com/MrKingLe0/UltimateBlockAnimation/releases) or [Modrinth](https://modrinth.com/plugin/ultimateblockanimation) and drop it into your `plugins/` folder.
+2. Restart your server and run `/uba wand`.
+3. <kbd>Left-Click</kbd> and <kbd>Right-Click</kbd> two opposite corners of your build, then run `/uba create <name>`.
+4. Build Frame #1 and <kbd>Shift</kbd> + <kbd>Right-Click</kbd> your Editor star to save it. Change blocks and capture as many frames as you want.
+5. Hit **Play** in the menu or run `/uba play <name>`. Run `/uba exit` when you're done.
+
+---
+
+## ▸ Commands & Permissions
+
+| Command | Description | Permission |
+| :--- | :--- | :--- |
+| `/uba` or `/uba menu` | Open the main menu | `uba.menu` |
+| `/uba wand` | Get the selection wand (<kbd>Q</kbd> to remove) | `uba.edit` |
+| `/uba create <name>` / `/uba delete <name>` | Create or delete an animation | `uba.edit` |
+| `/uba edit <name>` / `/uba exit` | Enter or leave Editor Mode | `uba.edit` |
+| `/uba play\|pause\|resume\|rewind\|stop <name>` | Control playback | `uba.play` |
+| `/uba animpresets` | Open saved animation presets | `uba.edit` |
+| `/uba presets` | Open the Particle Presets Studio | `uba.edit` |
+| `/uba export <name>` / `/uba import` | Export or import `.ubapack` files | `uba.edit` |
+| `/uba reload` | Reload config and messages | `uba.reload` |
+
+> **Aliases:** `/ubanim`, `/blockanim` &nbsp;|&nbsp; **Admin Wildcard:** `uba.admin` (default: OP)
+
+---
+
+## ▸ Building from Source
 
 ```bash
-gradle build
-```
-
-The compiled JAR will be generated at:
-`build/libs/UltimateBlockAnimation-1.0.0.jar`
-
-Drop the JAR into your Paper `1.21.11+` `plugins/` folder and restart the server.
-
-## Commands (`/uba`)
-| Command | Description |
-| --- | --- |
-| `/uba menu` | Open the main GUI listing all animations |
-| `/uba gui <name>` | Open the edit GUI for a specific animation |
-| `/uba wand` | Receive the Pos1 / Pos2 region selection wand |
-| `/uba create <name>` | Create an animation from your selection and open its GUI |
-| `/uba edit <name>` | Enter or exit Hotbar Editor Mode |
-| `/uba frame <add\|save\|load\|insert\|duplicate\|delete\|move\|delay\|gui> <name> [frame#] [value]` | Manage individual frames by command |
-| `/uba set <name> <updatemode\|entities\|autoplay\|mode\|delay\|startdelay\|looppause\|physics\|viewdistance> <value>` | Change animation settings by command |
-| `/uba play <name> [once\|loop\|pingpong]` | Play an animation |
-| `/uba pause\|resume\|stop <name>` | Control active playback |
-| `/uba list` / `/uba info <name>` / `/uba delete <name>` / `/uba reload` | Management utilities |
+git clone [https://github.com/MrKingLe0/UltimateBlockAnimation.git](https://github.com/MrKingLe0/UltimateBlockAnimation.git)
+cd UltimateBlockAnimation
+./gradlew clean build
