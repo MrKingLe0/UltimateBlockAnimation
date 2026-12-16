@@ -8,9 +8,9 @@
 
 <br />
 
-<a href="https://modrinth.com/plugin/your-slug"><img alt="Download on Modrinth" height="40" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/available/modrinth_vector.svg" /></a>
+<a href="https://modrinth.com/plugin/ultimateblockanimation"><img alt="Download on Modrinth" height="40" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/available/modrinth_vector.svg" /></a>
 <a href="https://discord.gg/your-invite"><img alt="Join Discord" height="40" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/social/discord-plural_vector.svg" /></a>
-<a href="https://github.com/your-repo/wiki"><img alt="Read Documentation" height="40" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/documentation/generic_vector.svg" /></a>
+<a href="https://github.com/MrKingLe0/UltimateBlockAnimation/wiki"><img alt="Read Documentation" height="40" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/documentation/generic_vector.svg" /></a>
 
 <br />
 
@@ -33,7 +33,7 @@
 
 ## ▸ Quick Start
 
-1. Download `UltimateBlockAnimation-1.0.0.jar` from [Releases](https://github.com/your-repo/releases) or [Modrinth](https://modrinth.com/plugin/your-slug) and drop it into your `plugins/` folder.
+1. Download `UltimateBlockAnimation-1.0.0.jar` from [Releases](https://github.com/MrKingLe0/UltimateBlockAnimation/releases) or [Modrinth](https://modrinth.com/plugin/ultimateblockanimation) and drop it into your `plugins/` folder.
 2. Restart your server and run `/uba wand`.
 3. <kbd>Left-Click</kbd> and <kbd>Right-Click</kbd> two opposite corners of your build, then run `/uba create <name>`.
 4. Build Frame #1 and <kbd>Shift</kbd> + <kbd>Right-Click</kbd> your Editor star to save it. Change blocks and capture as many frames as you want.
@@ -62,6 +62,6 @@
 ## ▸ Building from Source
 
 ```bash
-git clone [https://github.com/UltimateBlockAnimation.git](https://github.com/UltimateBlockAnimation.git)
+git clone [https://github.com/MrKingLe0/UltimateBlockAnimation.git](https://github.com/MrKingLe0/UltimateBlockAnimation.git)
 cd UltimateBlockAnimation
 ./gradlew clean build
