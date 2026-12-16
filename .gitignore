@@ -1,0 +1,31 @@
+# Gradle
+.gradle/
+build/
+bin/
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.zip
+*.iml
+*.iws
+*.ipr
+.vscode/
+nbproject/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Java
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Plugin output
+out/
+# Test servers
+run/
+test-server/
+# Documentation
+README.md
