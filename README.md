@@ -62,6 +62,6 @@
 ## ▸ Building from Source
 
 ```bash
-git clone [https://github.com/MrKingLe0/UltimateBlockAnimation.git](https://github.com/MrKingLe0/UltimateBlockAnimation.git)
+git clone https://github.com/MrKingLe0/UltimateBlockAnimation.git
 cd UltimateBlockAnimation
 ./gradlew clean build
