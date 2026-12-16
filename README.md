@@ -5,7 +5,7 @@
 
 <a href="https://discord.com/invite/r4gRhda8Mw"><img alt="Discord" height="40" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/social/discord-plural_vector.svg"></a>
 <a href="https://github.com/MrKingLe0/UltimateBlockAnimation/wiki"><img alt="Documentation" height="40" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/documentation/generic_vector.svg"></a>
-<a href="https://github.com/MrKingLe0/UltimateBlockAnimation/"><img alt="GitHub" height="40" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/available/github_vector.svg"></a>
+<a href="https://modrinth.com/plugin/ultimateblockanimation"><img alt="Download on Modrinth" height="40" src="https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/compact/available/modrinth_vector.svg" /></a>
 
 <kbd>Paper 1.21.11+ / 26.x</kbd> &nbsp; <kbd>Java 21+</kbd> &nbsp; <kbd>No Dependencies</kbd>
 
